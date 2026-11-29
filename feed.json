@@ -2,109 +2,25 @@
   "release": {
     "files": {
       "SHARING_AR.md": {
-        "sha256": "4a53c65092a93def05c2423f1585cdefabd066e35f1f19a97c79d1a1e9a8c911",
-        "size": 17210
-      },
-      "UPDATES_AR.md": {
-        "sha256": "4fd7d548bd57cff12d01404ed506c129bfffeba7d8259b6191a4a44f774a5a08",
-        "size": 18320
-      },
-      "app/__init__.py": {
-        "sha256": "9a687e8b8b8cc18d3096421732e938725e86249bc10c310c3fbd6ee2c529168e",
-        "size": 7336
-      },
-      "app/analytics.py": {
-        "sha256": "131492711708e68ea753a81c975c7bc5d2650b7d2637aef79770fe3eea2e3ced",
-        "size": 15633
-      },
-      "app/api.py": {
-        "sha256": "bb5b7c25ac97d65690d6530b41714d3dc5464b17bcf7f5341d786ba1d653f150",
-        "size": 63288
-      },
-      "app/column_layout.py": {
-        "sha256": "9780781b246d4de27b5603f62550cad5414b6076eb9cedf868f84ebf9baca483",
-        "size": 9319
-      },
-      "app/customize.py": {
-        "sha256": "19ddb381eb853b79ea0578658d5f459f1cf499e541abd7b91963fa8ccfe1d9e1",
-        "size": 19597
-      },
-      "app/desktop_notifications.py": {
-        "sha256": "f28c7277c94682c34403cb95ad29dbd32035283140c6fbd1af62e22034252ea8",
-        "size": 12593
-      },
-      "app/record_photos.py": {
-        "sha256": "cc81d891d114d67e883b4a009a74837b0932b1c1be5024dce6efc9802916a414",
-        "size": 7639
-      },
-      "app/static/css/operations.css": {
-        "sha256": "4657c22f69a58b9efb7ccb0c7088b20a9c73aa5fc6ea7d4d2966203553db0832",
-        "size": 14748
-      },
-      "app/static/js/app.js": {
-        "sha256": "5407ffdd11ca53623945d604d7b83b5057dde3a8f3b8661111f004dbec3610b7",
-        "size": 82816
-      },
-      "app/static/js/customize.js": {
-        "sha256": "5a8e366ddeaa2c10b2fbc5998ee1328628044e31153feb47686d81a19c640f02",
-        "size": 36469
-      },
-      "app/static/js/enhancements.js": {
-        "sha256": "1a6dddf56cb4aef94529a88f2902bc8068fccf7a0205c1a1b40bf4288724b359",
-        "size": 38233
-      },
-      "app/static/js/operations.js": {
-        "sha256": "55921f3370294bd32dc142297ad261aa7850034ad781ecc74020d2dd37dd3d64",
-        "size": 16583
-      },
-      "app/static/js/push-sw.js": {
-        "sha256": "ea9fee2ae04ba64cfe9fd1a5d6386bcfe03fcdb9d0a2c4c5dbd19a7ebfa055bd",
-        "size": 1240
-      },
-      "app/static/js/vehicle-monthly.js": {
-        "sha256": "4cd2e69f9176e47d982b4127815c4f03163855854e2ed8995b5a1b63d43c0e14",
-        "size": 11072
-      },
-      "app/static/js/webpush.js": {
-        "sha256": "a95d51eac343caea98869d11a5c186491748b838a5efb8c226d3dc78109a2b46",
-        "size": 7237
-      },
-      "app/templates/app.html": {
-        "sha256": "3415b5c413b8dae83a6b77c74b888f6b90190a3d2a57af034d3947d8698e7fe4",
-        "size": 1166
-      },
-      "app/vehicle_monthly.py": {
-        "sha256": "19789b3e5c340fa3ab347c9acc8e2c99819c4435e883c5582dd1ae39408ae240",
-        "size": 12820
-      },
-      "app/webpush.py": {
-        "sha256": "81123230e5033d377448bfdfd3bbf25b5d6af27df28e959a86eaa08e0960f7f3",
-        "size": 17502
-      },
-      "desktop_notify.py": {
-        "sha256": "5cc810d6a5cce883de365ac2bc1a03127031b27f178987515d636ded81cd2caf",
-        "size": 1290
-      },
-      "share_server.py": {
-        "sha256": "3604cec1dd0f44a7ab8e7aad62fdc85563ec60915d70579128999d6114cd7bf0",
-        "size": 4386
+        "sha256": "41101a34f330d6c875088e16b691c2c55506222c6779a86cc24877714ff0dcdb",
+        "size": 17987
       },
       "sharing.py": {
-        "sha256": "a059af53290bd2e83a9060011de8900bd97fae4dfb4cb73e877dfc6d5068147e",
-        "size": 20561
+        "sha256": "8b74ea23ab337a71b6501f7b9bd18c2add879ff58024fd12d9f06bff97461b0f",
+        "size": 22111
       }
     },
     "loader": 1,
-    "notes": "ألوان المدة المتبقية: أصفر من 30 إلى 21 يومًا وأحمر من 20 يومًا وما دون، مع مرحلتي تنبيه. عرض صورة الشهر فقط من الجدول وإدارة الأرشيف من تعديل السيارة. فرز وتصفية الأعمدة وترتيب يدوي محفوظ على المتصفح، وأولوية التراخيص المنتهية ثم القريبة. تخصيص وتحريك المؤشرات العامة. طباعة موظف واحد وإزالة القيمة الأصلية وإتاحة حالة المطابقة في المسميات وفتح ملفه على Drive مباشرة. حزمة تراكمية.",
+    "notes": "إصلاح تلقائي لانقطاع الكهرباء: عند بقاء جلسة zrok قديمة بعد الإغلاق المفاجئ، يتحقق البرنامج أنها تخص نفس الرابط ونفس المنفذ، يحذف الجلسة العالقة فقط مع الحفاظ على الاسم والرابط والبيانات، ثم يعيد الاتصال تلقائيًا في الخلفية.",
     "product": "EwanGuardsSystem",
     "requirements_sha256": "bb8aadc559e45c18facd40bb4cc5b623514ef4159c0dbda48921482e7ca340ba",
-    "sequence": 58,
-    "version": "4.9.9"
+    "sequence": 59,
+    "version": "4.9.10"
   },
-  "signature": "RKgmaRGYl1u/EQqSu9TWUZWcuuOYBpBOfrZAI9fdRY9qgXlx7Qj1ZZIArnC1fQ29OZmkK4+HgWED0TWoIYQABA==",
+  "signature": "RD4xKdj5g3DZgdUJOKXxf2Y7hA1IWJWO0QdCuD4C6ogLQwV4hLnM2Iy16vB5A6gZUbEPIi/lxqXskB+b/7wGDA==",
   "download": {
-    "url": "https://raw.githubusercontent.com/mahmoudbassem283-sys/ewan-guards-updates/93c1a9d3c112a0401156988eafc12488d580d3d3/releases/EwanGuards_workflow499_SIGNED.zip",
-    "size": 141809,
-    "sha256": "c65f0f773b12c90163ccf71f38d0bbc5a7bb25c61395181de9431ff449174930"
+    "url": "https://raw.githubusercontent.com/mahmoudbassem283-sys/ewan-guards-updates/cc63ade97c57e2b79eaaa6b37bcbee4c3456852d/releases/EwanGuards_power_recovery4910_SIGNED.zip",
+    "size": 14769,
+    "sha256": "4a6cb11070b7534d4c1bcd0e79b30a40285c360a724481c84ce53edc6a52a608"
   }
 }

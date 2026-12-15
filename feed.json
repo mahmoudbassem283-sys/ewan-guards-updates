@@ -1,26 +1,190 @@
 {
   "release": {
     "files": {
-      "SHARING_AR.md": {
-        "sha256": "41101a34f330d6c875088e16b691c2c55506222c6779a86cc24877714ff0dcdb",
-        "size": 17987
+      "app/__init__.py": {
+        "sha256": "90cc6f32da83d44b1faf74adec9812fc70ba2e339bc1109171af3e2c6e13a8f8",
+        "size": 7508
       },
-      "sharing.py": {
-        "sha256": "8b74ea23ab337a71b6501f7b9bd18c2add879ff58024fd12d9f06bff97461b0f",
-        "size": 22111
+      "app/analytics.py": {
+        "sha256": "131492711708e68ea753a81c975c7bc5d2650b7d2637aef79770fe3eea2e3ced",
+        "size": 15633
+      },
+      "app/api.py": {
+        "sha256": "4d544b068bcdc3459cb32ead21ce79f1409a549a792bb857fbf25688545a85b1",
+        "size": 63430
+      },
+      "app/attendance.py": {
+        "sha256": "1ac1d2c8e310da88ff91148b0f1eb7640ed76e5772d174a9516ab80cebe80dc0",
+        "size": 37164
+      },
+      "app/backup.py": {
+        "sha256": "64e4dd1d00b6c3bb88f7960e9c51ff84dbe8ec2f4ae3ad014b1f78764b4009f3",
+        "size": 8339
+      },
+      "app/column_layout.py": {
+        "sha256": "df10fa2afa13a591d1047a4d9e509ad2984feff8225138974bc77e7f156baaeb",
+        "size": 9336
+      },
+      "app/company_order.py": {
+        "sha256": "d2fa7aa0b85c58c09ea8d1c48fc5e55729c3d7c833eb314a6286e8ffa380ce6c",
+        "size": 551
+      },
+      "app/contract_workflow.py": {
+        "sha256": "c5774b97ff0746b4e7153d7e37206130a209ff89810af1355e5c3c4b47738013",
+        "size": 147833
+      },
+      "app/customize.py": {
+        "sha256": "9b913af04f33118eec28086533360477cfa674fd18e14bf4593294d1856f7e5b",
+        "size": 25309
+      },
+      "app/dates.py": {
+        "sha256": "b44252b9e254d32c9f2e5e916fe2bfa07095bfe5d322d2679c0e10811e8d98f5",
+        "size": 2452
+      },
+      "app/db.py": {
+        "sha256": "e0e8781d173949ef88c1f1c910bf8334e9ee705307c516d5552e3bc4acd4d286",
+        "size": 6689
+      },
+      "app/desktop_notifications.py": {
+        "sha256": "f28c7277c94682c34403cb95ad29dbd32035283140c6fbd1af62e22034252ea8",
+        "size": 12593
+      },
+      "app/enhancements.py": {
+        "sha256": "92f5f7ff9f9aaf2d186435681f72fdbe1d1b0d41f09fb1cf1af82967ede2aba0",
+        "size": 15387
+      },
+      "app/importer.py": {
+        "sha256": "8b915212b53b74729e76dccb5cfd4444869ef733e5ad200577220a8030ccc19d",
+        "size": 16291
+      },
+      "app/record_photos.py": {
+        "sha256": "cc81d891d114d67e883b4a009a74837b0932b1c1be5024dce6efc9802916a414",
+        "size": 7639
+      },
+      "app/reports.py": {
+        "sha256": "e71a96558b55b462d96e3bd17467a53e541e90eb59517b8e755a4430115642e0",
+        "size": 10598
+      },
+      "app/security.py": {
+        "sha256": "9fc5864fbb45409a41a30559199c42656d37dbfd24a64faa1150bfeb5a7a2002",
+        "size": 4431
+      },
+      "app/static/css/app.css": {
+        "sha256": "77a598d1c06833646a227c74caed2fbe54f218e58eae485bfed0e0dd962c0aa4",
+        "size": 32949
+      },
+      "app/static/css/contract-workflow.css": {
+        "sha256": "d9237edfccdb523c4ebc9c37f3818addfaf3f3dfacd8df5a07dbda12507e2192",
+        "size": 22264
+      },
+      "app/static/css/monitor.css": {
+        "sha256": "6d6c0a89fcf4dd241d6617f2b1a2864ed01542e842effbdf21e8790667e7cc51",
+        "size": 21132
+      },
+      "app/static/css/operations.css": {
+        "sha256": "4657c22f69a58b9efb7ccb0c7088b20a9c73aa5fc6ea7d4d2966203553db0832",
+        "size": 14748
+      },
+      "app/static/js/app.js": {
+        "sha256": "b2456fd1d7797624fe42bec1884bb87fb066b5b573f8bca400570ac5ccc52f63",
+        "size": 82006
+      },
+      "app/static/js/contract-workflow.js": {
+        "sha256": "8604f708b9771fbbb640a7cd60ebc68fede7fa99d5a9167a9e86d4b75b31e670",
+        "size": 125432
+      },
+      "app/static/js/customize.js": {
+        "sha256": "91a9152a383a46476ad80fdfbb7fd483fbf1b62a7c5f46f7febf7286a44731f8",
+        "size": 41156
+      },
+      "app/static/js/enhancements.js": {
+        "sha256": "08be249cfef03bd36d807e3aeae9d2481f576cf1848fc6efe12f1ca59faf375d",
+        "size": 38586
+      },
+      "app/static/js/executive.js": {
+        "sha256": "83ecfaf7dfd6b82d8465a446881bd9c551c081e098aebc6272ba1d2aa4b7dd6b",
+        "size": 34572
+      },
+      "app/static/js/hijri.js": {
+        "sha256": "1e9417e091347d8f2ae7c9c29f0db2b2b4fe51600f9cc76ebf3899d5366ce7cc",
+        "size": 1924
+      },
+      "app/static/js/layout531.js": {
+        "sha256": "efcd992b9893316dff40fae1bbf622d36110e1719706bdc42fb4d17e892c6527",
+        "size": 18351
+      },
+      "app/static/js/monitor.js": {
+        "sha256": "68140fca740cc9cee1e4fe39b7099c5738a7766ce35ac8d0d73364f93fab0c24",
+        "size": 22057
+      },
+      "app/static/js/operations.js": {
+        "sha256": "cfeaa733d91f1b703e9ff3398d7842dd4aaf95921ef14fb7307916de67792188",
+        "size": 17437
+      },
+      "app/static/js/push-sw.js": {
+        "sha256": "ea9fee2ae04ba64cfe9fd1a5d6386bcfe03fcdb9d0a2c4c5dbd19a7ebfa055bd",
+        "size": 1240
+      },
+      "app/static/js/updates.js": {
+        "sha256": "8105b7503b3a6451d292df9dd57a48050f35d65e913e261a53fafe9840a65571",
+        "size": 6084
+      },
+      "app/static/js/vehicle-monthly.js": {
+        "sha256": "4cd2e69f9176e47d982b4127815c4f03163855854e2ed8995b5a1b63d43c0e14",
+        "size": 11072
+      },
+      "app/static/js/webpush.js": {
+        "sha256": "5f4ba9d955e9444077d13ff20840d35d521c8545f19422e7b76b8156d4c3b37f",
+        "size": 7386
+      },
+      "app/templates/app.html": {
+        "sha256": "1a749d783b3c16bff337ed753bcd880b1cecc17740c96d932014e2f59a37a7fe",
+        "size": 1476
+      },
+      "app/updater_api.py": {
+        "sha256": "ea5ed5ba0fffbc48fc675ccccb6e36f8787a775a6c0a0d72ffed43de6a70ac68",
+        "size": 7507
+      },
+      "app/util.py": {
+        "sha256": "ae5990029b93bad7d1932fce65a96a7f260c146c8963672329de174a947ecee6",
+        "size": 1362
+      },
+      "app/vehicle_monthly.py": {
+        "sha256": "19789b3e5c340fa3ab347c9acc8e2c99819c4435e883c5582dd1ae39408ae240",
+        "size": 12820
+      },
+      "app/webpush.py": {
+        "sha256": "6512bc1fd93256cf40f4deefc033709af6edd4369c5c55a58864807816fbf889",
+        "size": 18320
+      },
+      "app/windows_shortcut.py": {
+        "sha256": "3e2ce81f5b3cf6ad91bc8523d5535833836e18e6255f5e7e6b0b5911f3ae2175",
+        "size": 2745
+      },
+      "app/workflow_claims.py": {
+        "sha256": "7f4a67f9dba11170dfd3b2f5cc180a31322f71a1b4fd9ae3ddcf6be51414983b",
+        "size": 7430
+      },
+      "app/workflow_evaluation.py": {
+        "sha256": "cede6db9a2169c248db00560d253596eaa68adcfbc40948b473a67fdc7d4cd41",
+        "size": 9705
+      },
+      "app/workflow_pdf.py": {
+        "sha256": "02f039b4c8d4052b8efaba3283f0f9b380fbbb005db3764dda84adace341d43c",
+        "size": 10558
       }
     },
     "loader": 1,
-    "notes": "إصلاح تلقائي لانقطاع الكهرباء: عند بقاء جلسة zrok قديمة بعد الإغلاق المفاجئ، يتحقق البرنامج أنها تخص نفس الرابط ونفس المنفذ، يحذف الجلسة العالقة فقط مع الحفاظ على الاسم والرابط والبيانات، ثم يعيد الاتصال تلقائيًا في الخلفية.",
+    "notes": "تحديث تراكمي للبرنامج الأصلي: اللوحة والتقييم الشهري والحضور والتغطيات والمستخلصات والأرشيف والغرامات والصلاحيات وإعدادات الأقسام واستمارات السيارات ورخص السائقين. لا تحتوي الحزمة على قاعدة بيانات أو ملفات تجريبية. خذ نسخة احتياطية قبل التثبيت.",
     "product": "EwanGuardsSystem",
     "requirements_sha256": "bb8aadc559e45c18facd40bb4cc5b623514ef4159c0dbda48921482e7ca340ba",
-    "sequence": 59,
-    "version": "4.9.10"
+    "sequence": 90,
+    "version": "5.3.7"
   },
-  "signature": "RD4xKdj5g3DZgdUJOKXxf2Y7hA1IWJWO0QdCuD4C6ogLQwV4hLnM2Iy16vB5A6gZUbEPIi/lxqXskB+b/7wGDA==",
+  "signature": "M8v68ocY5w1+hcRo/cP29I0q2P2DEimeTpN78bH01dtVNo/94KbMJEig+Ggo1Its/S2yVmCEXbQeitoIMgeWCA==",
   "download": {
-    "url": "https://raw.githubusercontent.com/mahmoudbassem283-sys/ewan-guards-updates/cc63ade97c57e2b79eaaa6b37bcbee4c3456852d/releases/EwanGuards_power_recovery4910_SIGNED.zip",
-    "size": 14769,
-    "sha256": "4a6cb11070b7534d4c1bcd0e79b30a40285c360a724481c84ce53edc6a52a608"
+    "url": "https://raw.githubusercontent.com/mahmoudbassem283-sys/ewan-guards-updates/0b01ab165a16837585f4b5e5fee2676c5d637ac4/releases/EwanGuards_5.3.7_SIGNED_UPDATE.zip",
+    "size": 298532,
+    "sha256": "4654e9b7a053fcdc890b62606bdba5be72d45c150fe7efd20e8239e626c14dc6"
   }
 }

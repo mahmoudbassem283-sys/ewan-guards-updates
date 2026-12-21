@@ -1,6 +1,6 @@
 # Ewan Guards signed updates
 
-Current release: **5.3.30**, sequence **116**.
+Current release: **5.3.31**, sequence **117**.
 
 Owner update source:
 
@@ -35,3 +35,5 @@ This repository contains signed distribution packages only. No customer database
 5.3.29 adds printing to reference and Drive previews on the 5.3.27 line. Private reference scans stay off this public feed.
 
 5.3.30 uses PDF.js (Apache-2.0) for in-app document preview. Equipment incidents no longer reduce inventory in draft statements.
+
+5.3.31 adds document zoom, native PDF printing where supported and parallel section loading.

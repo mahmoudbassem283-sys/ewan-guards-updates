@@ -1,6 +1,6 @@
 # Ewan Guards signed updates
 
-Current release: **5.3.35**, sequence **121**.
+Current release: **5.3.36**, sequence **122**.
 
 Owner update source:
 
